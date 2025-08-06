@@ -1,0 +1,38 @@
+                                        How to Activate the Virtual Environment
+                                        
+ mkdir projectA
+ cd projectA
+ python3.8 -m venv env
+
+
+
+source env/bin/activate
+
+
+
+
+
+Note that to activate your virtual environment on Widows, you will need to run the following code below (See this link to fully understand the differences between platforms):
+
+ env/Scripts/activate.bat //In CMD
+ 
+ 
+ env/Scripts/Activate.ps1 //In Powershel
+ 
+ 
+ source env/bin/activate
+ 
+ 
+ 
+ pip list
+
+
+
+
+How to Deactivate a Virtual Environment
+
+To deactivate your virtual environment, simply run the following code in the terminal:
+
+  deactivate
+
+                                        
